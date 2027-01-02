@@ -894,5 +894,9 @@
     "ManageFormats": "Bruger Tilpasset Formater",
     "EditSelectedImportLists": "Slet valgte filmfiler",
     "Unknown": "Ukendt",
-    "Unreleased": "Ikke udgivet"
+    "Unreleased": "Ikke udgivet",
+    "CountDownloadClientsSelected": "{count} film er valgt",
+    "CountArtistsSelected": "{count} film er valgt",
+    "ImportListRootFolderMissingRootHealthCheckMessage": "Der mangler flere rodmapper: {0}",
+    "StatisticsLoadError": "Kunne ikke indlæse lister"
 }

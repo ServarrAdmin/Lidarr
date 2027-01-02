@@ -846,5 +846,10 @@
     "EditSelectedImportLists": "चयनित मूवी फ़ाइलें हटाएं",
     "AutoTaggingRequiredHelpText": "लागू करने के लिए कस्टम प्रारूप के लिए इस {0} की स्थिति का मिलान होना चाहिए। अन्यथा एक {१} मैच पर्याप्त है।",
     "MassSearchCancelWarning": "यह एक बार रद्द नहीं किया जा सकता है जब तक कि रेडर को फिर से शुरू किए बिना।",
-    "Unreleased": "अनुपलब्ध"
+    "Unreleased": "अनुपलब्ध",
+    "CountIndexersSelected": "{0} मूवी (s) चयनित",
+    "ImportListRootFolderMissingRootHealthCheckMessage": "एकाधिक रूट फ़ोल्डर गायब हैं: {0}",
+    "SetAppTags": "रेडर टैग",
+    "ProfilesSettingsArtistSummary": "गुणवत्ता, भाषा और विलंब प्रोफ़ाइल",
+    "StatisticsLoadError": "सूचियाँ लोड करने में असमर्थ"
 }

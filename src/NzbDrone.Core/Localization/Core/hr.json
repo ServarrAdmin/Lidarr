@@ -365,5 +365,7 @@
     "ArtistIndexFooterDownloading": "Ponovno preuzimanje neuspješno",
     "DeleteSelectedCustomFormatsMessageText": "Jeste li sigurni da želite izbrisati ovu uvoznu listu isključenja?",
     "ManageFormats": "Prilagođeni format",
-    "Unreleased": "verzija"
+    "Unreleased": "verzija",
+    "CountDownloadClientsSelected": "{count} Kolekcija odabrano",
+    "CountIndexersSelected": "{count} Kolekcija odabrano"
 }

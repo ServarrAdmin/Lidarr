@@ -1380,5 +1380,7 @@
     "DownloadClientPriorityHelpText": "Priorità Client di Download da 1 (Più alta) a 50 (Più bassa). Predefinito: 1. Round-Robin è usato per i client con la stessa priorità.",
     "Completed": "Completato",
     "Unknown": "Sconosciuto",
-    "Unreleased": "Non rilasciato"
+    "Unreleased": "Non rilasciato",
+    "MediaFormats": "Formato Supporto",
+    "StatisticsLoadError": "Non riesco a caricare le liste"
 }

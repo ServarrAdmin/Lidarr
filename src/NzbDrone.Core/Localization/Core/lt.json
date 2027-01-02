@@ -11,5 +11,19 @@
     "60MinutesSixty": "60 minučių: {0}",
     "APIKey": "API raktas",
     "Docker": "Docker",
-    "Port": "Prievadas"
+    "Port": "Prievadas",
+    "Connections": "Pridėti jungtį",
+    "AddCondition": "Pridėti jungtį",
+    "EditConditionImplementation": "Pridėti jungtį - {implementationName}",
+    "EditConnectionImplementation": "Pridėti jungtį - {implementationName}",
+    "EditDownloadClientImplementation": "Pridėti jungtį - {implementationName}",
+    "AddConditionImplementation": "Pridėti jungtį - {implementationName}",
+    "EditIndexerImplementation": "Pridėti jungtį - {implementationName}",
+    "Connect": "Pridėti jungtį",
+    "Connection": "Pridėti jungtį",
+    "ConnectionLost": "Pridėti jungtį",
+    "EditImportListImplementation": "Pridėti jungtį - {implementationName}",
+    "AddDownloadClientImplementation": "Pridėti jungtį - {implementationName}",
+    "AddImportListImplementation": "Pridėti jungtį - {implementationName}",
+    "AddIndexerImplementation": "Pridėti jungtį - {implementationName}"
 }

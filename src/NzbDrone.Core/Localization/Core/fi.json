@@ -1382,5 +1382,7 @@
     "Statistics": "Tilastot",
     "StatisticsLoadError": "Tilastoja ei voida ladata",
     "Unknown": "Tuntematon",
-    "Unreleased": "Julkaisematon"
+    "Unreleased": "Julkaisematon",
+    "ArtistStatus": "Listan tila",
+    "MediaFormats": "Julkaisumuoto"
 }

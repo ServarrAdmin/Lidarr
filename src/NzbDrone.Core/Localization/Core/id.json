@@ -216,5 +216,6 @@
     "DeleteSelectedCustomFormats": "Format Khusus",
     "MinimumCustomFormatScore": "Format Khusus",
     "ManageFormats": "Format Khusus",
-    "ArtistIndexFooterDownloading": "Pengunduhan Ulang Gagal"
+    "ArtistIndexFooterDownloading": "Pengunduhan Ulang Gagal",
+    "CountDownloadClientsSelected": "{count} serial dipilih"
 }

@@ -881,5 +881,9 @@
     "EditSelectedImportLists": "Xóa các tệp phim đã chọn",
     "AutoTaggingRequiredHelpText": "Điều kiện {0} này phải phù hợp để áp dụng định dạng tùy chỉnh. Nếu không, một kết hợp {1} duy nhất là đủ.",
     "Unknown": "Không rõ",
-    "Unreleased": "Không có sẵn"
+    "Unreleased": "Không có sẵn",
+    "CountIndexersSelected": "{0} Phim đã chọn",
+    "ImportListRootFolderMissingRootHealthCheckMessage": "Nhiều thư mục gốc bị thiếu: {0}",
+    "ProfilesSettingsArtistSummary": "Cấu hình Chất lượng, Ngôn ngữ và Độ trễ",
+    "StatisticsLoadError": "Không thể tải danh sách"
 }

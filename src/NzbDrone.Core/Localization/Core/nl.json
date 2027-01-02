@@ -1398,5 +1398,16 @@
     "TopAlbumGenres": "Top {count} albumgenres",
     "TopMediaFormats": "Top {count} mediabestandsindelingen",
     "TrackQualities": "Trackkwaliteiten",
-    "MediaFormats": "Media formaten"
+    "MediaFormats": "Media formaten",
+    "AcoustIdConnect": "Verbinden met AcoustID",
+    "AcoustIdConnectEnded": "Het AcoustID-verzoek is geweigerd of verlopen. Probeer het opnieuw",
+    "AcoustIdConnectFailed": "Kan AcoustID niet bereiken. Probeer het later opnieuw",
+    "AcoustIdConnectNotApproved": "{appName} is nog niet goedgekeurd op AcoustID. Keur het goed en probeer het daarna opnieuw",
+    "AcoustIdUserApiKey": "AcoustID API sleutel",
+    "AcoustIdUserApiKeyCheckMessage": "Geen AcoustID API-sleutel ingesteld; vingerafdrukken is uitgeschakeld. Voeg er een toe via Instellingen > Mediabeheer (Geavanceerd weergeven)",
+    "AcoustIdUserApiKeyHelpText": "Vereist voor vingerafdruk opzoekacties. Plak je sleutel hier of druk op de knop hieronder",
+    "AcoustIdUserApiKeyHelpTextWarning": "Audio-fingerprinting is uitgeschakeld totdat er een sleutel is toegevoegd",
+    "AcoustIdUserApiKeyInvalid": "AcoustID heeft deze API-sleutel afgewezen",
+    "AcoustIdUserApiKeyRejectedCheckMessage": "AcoustID heeft de API-sleutel afgewezen; audio-fingerprinting is uitgeschakeld. Werk de sleutel bij via Instellingen > Mediabeheer (Geavanceerd weergeven)",
+    "Decade": "{decade}s"
 }

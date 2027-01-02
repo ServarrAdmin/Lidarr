@@ -847,5 +847,9 @@
     "TheLogLevelDefault": "Notkunarstigið er sjálfgefið „Upplýsingar“ og er hægt að breyta því",
     "EditSelectedImportLists": "Eyða völdum kvikmyndaskrám",
     "AutoTaggingRequiredHelpText": "Þetta {0} skilyrði verður að passa til að sérsniðna sniðið gildi. Annars nægir einn {1} samsvörun.",
-    "Unreleased": "Ófáanlegt"
+    "Unreleased": "Ófáanlegt",
+    "CountIndexersSelected": "{0} Kvikmynd (ir) valdar",
+    "ImportListRootFolderMissingRootHealthCheckMessage": "Margar rótarmöppur vantar: {0}",
+    "ProfilesSettingsArtistSummary": "Gæði, tungumál og töf snið",
+    "StatisticsLoadError": "Ekki er hægt að hlaða lista"
 }

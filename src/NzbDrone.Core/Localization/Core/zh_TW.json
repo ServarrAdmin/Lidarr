@@ -1124,5 +1124,6 @@
     "AddNewAlbumSearchForNewAlbum": "開始搜尋缺失的電影",
     "Completed": "已完成",
     "Unknown": "未知",
-    "Unreleased": "未發行"
+    "Unreleased": "未發行",
+    "StatisticsLoadError": "無法載入匯入清單"
 }

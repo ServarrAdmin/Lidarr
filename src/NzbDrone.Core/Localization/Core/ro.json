@@ -898,5 +898,9 @@
     "EditSelectedImportLists": "Ștergeți fișierele film selectate",
     "AutoTaggingRequiredHelpText": "Această condiție {0} trebuie să se potrivească pentru aplicarea formatului personalizat. În caz contrar, o singură potrivire {1} este suficientă.",
     "Unknown": "Necunoscut",
-    "Unreleased": "Indisponibil"
+    "Unreleased": "Indisponibil",
+    "SceneInformation": "Informații sezon",
+    "ImportListRootFolderMissingRootHealthCheckMessage": "Lipsesc multiple foldere rădăcină: {0}",
+    "ProfilesSettingsArtistSummary": "Calitate, Limbă și Profile de Întârziere",
+    "StatisticsLoadError": "Nu se pot încărca listele"
 }

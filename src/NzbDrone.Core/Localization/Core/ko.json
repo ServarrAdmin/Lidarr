@@ -1389,5 +1389,7 @@
     "Statistics": "통계",
     "StatisticsLoadError": "통계를 불러오지 못했습니다",
     "Unknown": "알 수 없음",
-    "Unreleased": "미출시"
+    "Unreleased": "미출시",
+    "ArtistStatus": "목록 상태",
+    "MediaFormats": "매체 형식"
 }

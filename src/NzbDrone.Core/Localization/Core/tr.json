@@ -1203,5 +1203,8 @@
     "TrustedNetworksHelpText": "Güvenilen ters vekillerin (reverse proxy) üzerinde bulunduğu, CIDR gösterimindeki IP adreslerinin veya ağların virgülle ayrılmış listesi. Örneğin: 172.17.0.1, 10.0.0.0/8 veya fc00::/7. Yalnızca doğru üstbilgileri (header) gönderecek şekilde düzgün yapılandırılmış vekilleri ekleyin.",
     "Completed": "Tamamlandı",
     "Unknown": "Bilinmeyen",
-    "Unreleased": "Yayınlanmamış"
+    "Unreleased": "Yayınlanmamış",
+    "AllowedHostsNotConfiguredHealthCheckMessage": "İzin Verilen Ana Bilgisayarlar (Allowed Hosts) yapılandırılmadı, {appName} her türlü ana bilgisayar adından gelen istekleri kabul edecektir. {appName} uygulamasına ulaşmak için hangi ana bilgisayar adlarının kullanılabileceğini sınırlandırmak için Genel ayarlardan İzin Verilen Ana Bilgisayarlar seçeneğini ayarlayın.",
+    "ArtistStatus": "Liste Durumu",
+    "StatisticsLoadError": "Listeler yüklenemiyor"
 }

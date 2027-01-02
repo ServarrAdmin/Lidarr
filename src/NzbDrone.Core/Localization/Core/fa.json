@@ -62,5 +62,10 @@
     "Connect": "افزودن پیوند",
     "EditReleaseProfile": "افزودن نمایه تاخیر",
     "ReleaseProfile": "افزودن نمایه تاخیر",
-    "DeleteQualityProfile": "افزودن نمایه تاخیر"
+    "DeleteQualityProfile": "افزودن نمایه تاخیر",
+    "QualityProfile": "افزودن نمایه تاخیر",
+    "QualityProfiles": "افزودن نمایه تاخیر",
+    "ShowQualityProfile": "افزودن نمایه تاخیر",
+    "AddQualityProfile": "افزودن نمایه تاخیر",
+    "EditQualityProfile": "افزودن نمایه تاخیر"
 }

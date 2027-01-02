@@ -1363,5 +1363,7 @@
     "NotificationsSettingsUpdateMapPathsFrom": "Mapovat cestu na",
     "ArtistWasDeletedFromMusicBrainz": "Umělec byl smazán z MusicBrainz",
     "Completed": "Dokončit",
-    "Unreleased": "Nedostupné"
+    "Unreleased": "Nedostupné",
+    "MediaFormats": "Formát média",
+    "StatisticsLoadError": "Nelze načíst seznamy"
 }

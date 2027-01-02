@@ -1387,5 +1387,8 @@
     "RemovedArtistSingleRemovedHealthCheckMessage": "艺术家 {artist} 已从 MusicBrainz 中删除",
     "Completed": "已观看",
     "Unknown": "未知",
-    "Unreleased": "未发布"
+    "Unreleased": "未发布",
+    "ArtistStatus": "列表状态",
+    "MediaFormats": "媒体格式",
+    "StatisticsLoadError": "无法加载列表"
 }

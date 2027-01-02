@@ -1380,5 +1380,8 @@
     "UpdatingIsDisabledInsideADockerContainerUpdateTheContainerImageInstead": "Актуализирането е деактивирано в контейнер docker.  Вместо това актуализирайте образа на контейнера.",
     "Completed": "Завършено",
     "Unknown": "Неизвестно",
-    "Unreleased": "Не е на разположение"
+    "Unreleased": "Не е на разположение",
+    "ArtistStatus": "Статус на списъка",
+    "MediaFormats": "Формат на носителя",
+    "StatisticsLoadError": "Неуспешно зареждане на списъци"
 }

@@ -1377,5 +1377,8 @@
     "RemoveRootFolderArtistsMessageText": "Ви впевнені, що хочете видалити кореневу папку '{name}'? Файли та папки не будуть видалені з диска, і виконавці в цій кореневій папці не будуть видалені з {appName}.",
     "Completed": "Завершено",
     "Unknown": "Невідомо",
-    "Unreleased": "Не випущено"
+    "Unreleased": "Не випущено",
+    "ArtistStatus": "Статус списку",
+    "MediaFormats": "Формат носія",
+    "StatisticsLoadError": "Не вдалося завантажити списки"
 }

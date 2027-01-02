@@ -1399,5 +1399,15 @@
     "MediaFormats": "Formatos de Mídia",
     "TopAlbumGenres": "Principais {count} Gêneros de Álbuns",
     "TopMediaFormats": "Principais {count} Formatos de Mídia",
-    "TrackQualities": "Qualidades das Faixas"
+    "TrackQualities": "Qualidades das Faixas",
+    "AcoustIdConnect": "Conecte-se ao AcoustID",
+    "AcoustIdConnectEnded": "A solicitação AcoustID foi recusada ou expirou. Tente novamente",
+    "AcoustIdConnectFailed": "Não foi possível acessar o AcoustID. Tente novamente mais tarde",
+    "AcoustIdConnectNotApproved": "{appName} ainda não foi aprovado no AcoustID. Aprove e tente novamente",
+    "AcoustIdUserApiKey": "Chave de API AcoustID",
+    "AcoustIdUserApiKeyCheckMessage": "Nenhuma chave de API AcoustID definida, a impressão digital está desativada. Adicione um em Configurações > Gerenciamento de mídia (Mostrar avançado)",
+    "AcoustIdUserApiKeyHelpText": "Obrigatório para pesquisas de impressão digital. Cole sua chave aqui ou pressione o botão abaixo",
+    "AcoustIdUserApiKeyHelpTextWarning": "A impressão digital fica desativada até que uma chave seja adicionada",
+    "AcoustIdUserApiKeyInvalid": "AcoustID rejeitou esta chave de API",
+    "AcoustIdUserApiKeyRejectedCheckMessage": "AcoustID rejeitou a chave API, a impressão digital está desativada. Atualize-o em Configurações > Gerenciamento de mídia (Mostrar avançado)"
 }

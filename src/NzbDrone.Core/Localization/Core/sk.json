@@ -1389,5 +1389,7 @@
     "Statistics": "Štatistiky",
     "StatisticsLoadError": "Nie je možné načítať štatistiky",
     "Unknown": "Neznáme",
-    "Unreleased": "Nevydané"
+    "Unreleased": "Nevydané",
+    "ArtistStatus": "Stav zoznamu",
+    "MediaFormats": "Formát média"
 }

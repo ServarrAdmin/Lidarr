@@ -845,5 +845,10 @@
     "TheLogLevelDefault": "ระดับการบันทึกมีค่าเริ่มต้นเป็น \"ข้อมูล\" และสามารถเปลี่ยนแปลงได้",
     "EditSelectedImportLists": "ลบไฟล์ภาพยนตร์ที่เลือก",
     "AutoTaggingRequiredHelpText": "เงื่อนไข {0} นี้ต้องตรงกับรูปแบบที่กำหนดเองจึงจะใช้ได้ มิฉะนั้นการจับคู่ {1} รายการเดียวก็เพียงพอแล้ว",
-    "Unreleased": "ไม่พร้อมใช้งาน"
+    "Unreleased": "ไม่พร้อมใช้งาน",
+    "CountIndexersSelected": "{0} ภาพยนตร์ที่เลือก",
+    "ImportListRootFolderMissingRootHealthCheckMessage": "ไม่มีโฟลเดอร์รากหลายโฟลเดอร์: {0}",
+    "SetAppTags": "แท็กเรดาร์",
+    "ProfilesSettingsArtistSummary": "โปรไฟล์คุณภาพภาษาและความล่าช้า",
+    "StatisticsLoadError": "ไม่สามารถโหลดรายการ"
 }

@@ -1389,5 +1389,7 @@
     "Statistics": "Statistiques",
     "StatisticsLoadError": "Impossible de charger les statistiques",
     "Unknown": "Inconnu",
-    "Unreleased": "Version non disponible"
+    "Unreleased": "Version non disponible",
+    "ArtistStatus": "Statut de la liste",
+    "MediaFormats": "Format des médias"
 }

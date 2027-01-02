@@ -1119,5 +1119,13 @@
     "SceneNumberHasntBeenVerifiedYet": "Número da cena ainda não foi verificado",
     "TestParsing": "Alerta de teste",
     "Completed": "Completo",
-    "Unreleased": "Indisponível"
+    "Unreleased": "Indisponível",
+    "MassAlbumsCutoffUnmetWarning": "Tem a certeza que pretende pesquisar por todos os {totalRecords} episódios sem correspondência?",
+    "RecycleBinUnableToWriteHealthCheck": "Incapaz de escrever para a pasta de reciclagem configurada: {path}. Garanta que o caminho existe e que tem permissão de escrita pelo utilizador a correr {appName}",
+    "SearchForAllCutoffUnmetAlbumsConfirmationCount": "Tem a certeza que pretende pesquisar por todos os {totalRecords} episódios sem correspondência?",
+    "SearchForAllMissingAlbumsConfirmationCount": "Tem a certeza que pretende pesquisar por todos os {totalRecords} episódios em falta?",
+    "ProfilesSettingsArtistSummary": "Perfis de qualidade, idioma e atraso",
+    "ReleaseProfileTagArtistHelpText": "Os perfis de lançamento serão aplicados às séries com pelo menos uma etiqueta correspondente. Deixe em branco para aplicar a todas as séries",
+    "RemoveRootFolderArtistsMessageText": "Tem a certeza de que pretende remover a pasta raiz '{path}'? Os ficheiros e pastas não serão eliminados do disco e as séries nesta pasta raiz não serão removidas do {appName}.",
+    "StatisticsLoadError": "Não foi possível carregar as listas"
 }

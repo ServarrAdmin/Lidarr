@@ -404,5 +404,22 @@
     "IsShowingMonitoredMonitorSelected": "Monitorer valgte",
     "IndexerStatusCheckAllClientMessage": "Alle lister er utilgjengelige grunnet svikt",
     "NotificationStatusAllClientHealthCheckMessage": "Alle lister er utilgjengelige grunnet svikt",
-    "Unreleased": "utgivelse"
+    "Unreleased": "utgivelse",
+    "CountDownloadClientsSelected": "{count} importliste(r) valgt",
+    "CountIndexersSelected": "{count} samling(er) valgt",
+    "ImportListRootFolderMissingRootHealthCheckMessage": "Manglende rotmappe for importliste(r): {rootFolderInfo}",
+    "IndexerStatusCheckSingleClientMessage": "Alle lister er utilgjengelige grunnet svikt",
+    "Monitoring": "Monitorert",
+    "NotificationStatusSingleClientHealthCheckMessage": "Alle lister er utilgjengelige grunnet svikt",
+    "UpdateCheckStartupNotWritableMessage": "Kunne ikke installere oppdateringen fordi oppstartsmappen \"{startupFolder}\" ikke er skrivbar av brukeren \"{userName}\".",
+    "ResetDefinitions": "Kvalitetsdefinisjoner",
+    "ImportListStatusCheckSingleClientMessage": "Lister utilgjengelige grunnet svikter: {importListNames}",
+    "UpdateCheckStartupTranslocationMessage": "unne ikke installere oppdateringen fordi oppstartsmappen \"{startupFolder}\" er i en App Translocation mappe.",
+    "SelectAlbum": "Avmarker alle",
+    "UpdateCheckUINotWritableMessage": "Oppdateringen kunne ikke installeres fordi UI mappa \"{uiFolder}\" ikke er skrivbar av brukeren \"{userName}\".",
+    "Monitor": "Monitorert",
+    "ImportListRootFolderMultipleMissingRootsHealthCheckMessage": "Flere manglende rotmapper for importlister: {rootFolderInfo}",
+    "IndexerLongTermStatusCheckSingleClientMessage": "Alle indexere er utilgjengelige på grunn av feil i mer enn 6 timer",
+    "ShowMonitored": "Monitorert",
+    "DownloadClientStatusCheckAllClientMessage": "Alle lister er utilgjengelige grunnet svikt"
 }

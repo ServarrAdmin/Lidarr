@@ -1389,5 +1389,7 @@
     "Statistics": "Statisztika",
     "StatisticsLoadError": "Statisztika nem tölthető be",
     "Unknown": "Ismeretlen",
-    "Unreleased": "Kiadatlan"
+    "Unreleased": "Kiadatlan",
+    "ArtistStatus": "Listaállapot",
+    "MediaFormats": "Közepes formátum"
 }

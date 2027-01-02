@@ -1389,5 +1389,7 @@
     "Statistics": "Статистика",
     "StatisticsLoadError": "Не удалось загрузить статистику",
     "Unknown": "Неизвестный",
-    "Unreleased": "Неизданный"
+    "Unreleased": "Неизданный",
+    "ArtistStatus": "Статус списка",
+    "MediaFormats": "Формат медиа"
 }
